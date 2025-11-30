@@ -3,7 +3,7 @@
 
 /* calculatePercentage:
  * - If a.total == 0, return 0.0 to avoid division by zero.
- * - Normal case: (attended * 100.0) / total
+ * - Normal case: (attended * 100.0) / totalx
  */
 float calculatePercentage(Attendance a) {
     if (a.total == 0) {
